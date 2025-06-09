@@ -24,8 +24,23 @@ This project provides a NestJS API endpoint to securely generate presigned URLs 
 
 ## Setup and Run
 
-1. Clone the repository:
+### Setup Environment Variables
+
+This project includes a `.env.example` file that lists all required environment variables.
+
+To set up your environment variables, follow these steps:
+
+1. Copy `.env.example` to `.env`:
 
    ```bash
-   git clone <repository-url>
-   cd <project-folder>
+   cp .env.example .env
+
+### Clone the Repository
+git clone https://github.com/IslamAhmed0/bunny-tus-upload.git
+cd bunny-tus-upload
+
+### Install Dependencies
+npm install
+
+### Run the Project
+npm run start:dev
